@@ -15,9 +15,9 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: false # includes a list of news items
+  enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  limit: # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
@@ -25,6 +25,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I’m Tianyi Xu, a first-year Ph.D. student in Computer Science at Oregon State University, advised by [Prof. Huazheng Wang](https://huazhengwang.github.io/). I graduated from the University of Wisconsin–Madison with a B.S. in Computer Science, Data Science, and Mathematics, where I worked with [Prof. Junjie Hu](https://junjiehu.github.io/). I also worked closely with [Shaobo Wang](https://gszfwsb.github.io/) and [Prof. Linfeng Zhang](https://openreview.net/profile?id=~Linfeng_Zhang2) at Shanghai Jiao Tong University, and [Prof. Claudia Solís-Lemus](https://solislemuslab.github.io/pages/people.html) at UW–Madison.
+I’m Tianyi Xu, a first-year Ph.D. student in Artificial Intelligence at Oregon State University, advised by [Prof. Huazheng Wang](https://huazhengwang.github.io/). I graduated from the University of Wisconsin–Madison with a B.S. in Computer Science, Data Science, and Mathematics, where I worked with [Prof. Junjie Hu](https://junjiehu.github.io/) and [Prof. Claudia Solís-Lemus](https://solislemuslab.github.io/pages/people.html).
 
-**Research interests.** I develop efficient and adaptive methods for AI agents, spanning multi-agent systems, test-time training and adaptation, self-evolution, and data-centric AI, where capability, reliability, and compute efficiency must be jointly optimized.
+**I study how AI systems can continuously improve:** from making better use of data during training to building agents that adapt, evaluate, and evolve on their own. My research sits at the intersection of **data-centric AI** and **self-improving agents**, spanning three closely connected directions:
+
+- **Data-centric AI:** Improving model capabilities and training efficiency through principled data selection, curation, and synthesis ([OPUS](https://arxiv.org/abs/2602.05400), [EvoPool](https://arxiv.org/abs/2606.01617)).
+- **Self-improving agents:** Building agents that continually improve through lifelong adaptation, multi-agent evolution, and training-based recursive self-improvement ([EVOCHAMBER](https://arxiv.org/abs/2605.11136), [MemCryst](https://arxiv.org/abs/2610.32295)).
+- **Autonomous verification and evaluation:** Developing scalable verifiers and agent-designed evaluation loops that provide reliable feedback for open-ended self-improvement ([UCoE](https://arxiv.org/abs/2610.17609), [EvalResearchBench](https://arxiv.org/abs/2610.04184)).
