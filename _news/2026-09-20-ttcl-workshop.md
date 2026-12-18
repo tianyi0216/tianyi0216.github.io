@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Earlier versions of [UCoE](https://arxiv.org/abs/2610.17609) and [MemCryst](https://arxiv.org/abs/2610.32295) were accepted to the [TTCL Workshop @ NeurIPS 2026](https://ttcl-agents.github.io/)!
+[MemCryst](https://arxiv.org/abs/2610.32295) and an earlier version of [UCoE](https://arxiv.org/abs/2610.17609) were accepted to the [TTCL Workshop @ NeurIPS 2026](https://ttcl-agents.github.io/)!
